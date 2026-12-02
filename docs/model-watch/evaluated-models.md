@@ -1,5 +1,26 @@
 # Evaluated frontier model ledger
 
+## Liquid d1.3-ultra — Scout 122, 2026-12-01
+
+Canonical OpenRouter checkpoint `liquid/d1.3-ultra-20261130`, public alias
+`liquid/d1.3-ultra`, native selector `d1.3-ultra`. Distinct from
+`liquid/d1.2-ultra-20261116`. Exact dated requests and served identity
+verified on the Liquid-only Decisions route for image and text Choice.
+Native default computation, with no selectable effort or within-task effort
+comparison. Previous direct Liquid access preflight on November 27 ended
+before inference. [Campaign and direct owner records](../scout/scout-122-d13-ultra-evaluation-routing.md#openrouter-campaign-resumed--december-1-2026).
+
+| Owner and task | Attempt and disposition |
+| --- | --- |
+| Board Game Ingester reviewed orientation | Fresh matched image `f24-04`: 0/1 each. Both automatic keeps missed the required 90° clockwise rotation. Retain reviewed Gemini Decision 1 with operator inspection. Reopen on a checkpoint or source-backed change plausibly correcting hard rotations. Wider economics and reliability unmeasured. |
+| Echo Forge operative playback intent | Fresh matched 1/2 versus d1.2-ultra 2/2. One versus zero false actions. Both recalled the one operative command. Retain d1.2-ultra. Reopen on a checkpoint or source-backed change addressing hypothetical requests without harming recall. Wider economics and reliability unmeasured. |
+| Dossier possible-identity questions | Exact four-choice passed source guard. Fresh matched 340 held out across three repeats: Liquid at 0.75 found 15/18 useful each with 3/2/2 false. Luna at 0.65 found 17/18 useful with 10 false each. p95 577 vs 356 ms. Retain Luna and Story 186 hold. Independent panel untriggered. Reopen for a checkpoint or predeclared policy change that plausibly recovers useful recall while preserving the false-question gain. |
+| Doc Web illustration geometry | Exact route catalog-listed. Liquid adapter lacks the required typed variable-length image boxes contract. No candidate or control dispatch. Retain the Gemini Flash geometry control. Reopen only with an authorized exact-model route supporting the required boxes contract and eligible fixtures. |
+
+December 1 campaign settled US$0.222227964 with US$0 unresolved against
+US$8.00. Inference was restricted to public/licensed or authored synthetic
+fixtures. No account or route qualification for private use was inferred.
+
 ## Perplexity Decider v1.3 and Flash v1.3 — Scout 121, 2026-11-22
 
 Canonical native selectors `pplx-decider-v1.3` (27B, alias

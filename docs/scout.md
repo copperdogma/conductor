@@ -1,5 +1,10 @@
 # Scout Log
 
+- `2026-11-27` — [Scout 122 — Liquid d1.3-ultra](./scout/scout-122-d13-ultra-evaluation-routing.md) — `OpenRouter campaign completed December 1; retain incumbents`
+  Hard-case stops for orientation and playback, useful-recall loss for identity,
+  and a typed boxes transport stop for geometry. US$0.222227964 settled and
+  US$0 unresolved against US$8.00.
+
 - `2026-11-22` — [Scout 121 — Perplexity Decider v1.3 and Flash v1.3](./scout/scout-121-perplexity-decider-v13-evaluation-routing.md) — `Complete, retain all three incumbents`
   Both challengers failed hard cases in orientation and playback intent.
   Decider won Dossier's standing comparison and failed independent qualification.
