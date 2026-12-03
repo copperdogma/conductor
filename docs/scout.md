@@ -1,5 +1,10 @@
 # Scout Log
 
+- `2026-12-03` — [Scout 123 — Standard Amazon Ergo 1.0](./scout/scout-123-amazon-ergo-base-evaluation-routing.md#openrouter-campaign-result--december-3-2026) — `Retain incumbents`
+  Storybook stopped on source-fidelity gaps. Dossier and CineForge need
+  stricter schema support. US$0.41241991 accounted against US$14.00 on the
+  revised route, with US$0 unresolved.
+
 - `2026-11-27` — [Scout 122 — Liquid d1.3-ultra](./scout/scout-122-d13-ultra-evaluation-routing.md) — `OpenRouter campaign completed December 1; retain incumbents`
   Hard-case stops for orientation and playback, useful-recall loss for identity,
   and a typed boxes transport stop for geometry. US$0.222227964 settled and

@@ -1,5 +1,34 @@
 # Evaluated frontier model ledger
 
+## Amazon Ergo 1.0 — Scout 123, 2026-12-03
+
+Canonical Bedrock ID `amazon.ergo-1.0`, selected inference profile
+`global.amazon.ergo-1.0`, router listing `amazon/ergo-1.0`.
+This is the post-trained checkpoint, distinct from the pretraining checkpoint
+described in Amazon's release. Dossier direct SemanticGraph, Storybook persona
+and complete extraction/linking, and CineForge ScriptBible stopped at owner
+access preflight. No authorized Bedrock evaluation credential or AWS identity
+was identified. US$0 spent and US$0 unresolved of US$15.25. Access remains
+unverified. CineForge's exact schema has numeric bounds outside Bedrock's
+documented schema subset. No live transport, reliability, capability or
+economics evidence for any lane. Native fixed reasoning planned, untested, with no
+within-task calibration. Retain the current task paths pending comparison.
+Resume only with designated direct Bedrock access or separately approved and
+qualified alternative route. [Campaign and owner preflight results](../scout/scout-123-amazon-ergo-base-evaluation-routing.md#selected-campaign--direct-bedrock-access-stop).
+
+Approved same-day OpenRouter follow-up pinned `amazon-bedrock/global`.
+US$0.41241991 accounted (US$0.09196579 billed, US$0.32045412 usage
+estimates), zero unresolved, against US$14.00.
+
+| Owner and task | Latest evidence and decision | Retry trigger |
+| --- | --- | --- |
+| Dossier direct SemanticGraph | Offline exact-schema stop across all three selected requests. Bedrock excludes `minimum`, `minLength`, and `minItems: 2`. Zero spend. Live access, quality, fixed effort and economics unmeasured. Retain Sol references. | Authorized exact route with source-backed support for those constraints. |
+| Storybook persona | Access and transport qualified. Fixed effort, 8,192 cap. Fresh 3/4 versus Luna 4/4. Failed source certainty gate. Mean 3.320 s vs 1.744 s, subject US$0.01206181 vs US$0.000213935. No calibration or independent qualification. Retain Luna. | Checkpoint or source-backed change plausibly preserving uncertainty across turns. |
+| Storybook extraction/linking | Exact strict-schema transport qualified on LC-026. Fixed effort, 65,536 cap. Fresh 0.83045 structure/0.83046 linkage/0.92 semantics versus Opus 0.96356/0.87121/0.92. Failed date attribution and certainty gates. 54.795 s/US$0.0745285 vs 61.464 s/US$0.1932 estimated. No calibration. Retain Opus research reference and Dossier product path. | Change plausibly addressing ambiguous linking and source-grounded date and uncertainty errors. |
+| CineForge ScriptBible | Deferred from the revised run. Exact hosted schema support is blocked by required numeric bounds. Quality, effort and economics remain unmeasured. Retain Gemini 3.5 Flash-Lite. | Compatible authorized route or separately scoped adapter study. |
+
+[Campaign and direct owner artifacts](../scout/scout-123-amazon-ergo-base-evaluation-routing.md#openrouter-campaign-result--december-3-2026).
+
 ## Liquid d1.3-ultra — Scout 122, 2026-12-01
 
 Canonical OpenRouter checkpoint `liquid/d1.3-ultra-20261130`, public alias
