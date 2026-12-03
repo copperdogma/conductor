@@ -1,5 +1,11 @@
 # Scout Log
 
+- `2026-12-03` — [Scout 124 — GLM-5.4 evaluation](./scout/scout-124-glm-54-evaluation-routing.md#results-and-replacement-decisions) — `Complete, retain production incumbents`
+  GLM won Dossier's two-snapshot namesake screen. A $0 Storybook replay
+  confirmed that both arms kept the women separate and stored the aunt's
+  open legal-name question. Retain Sol for the shared production job.
+  The five-owner campaign reconciled 53 paid generations for US$2.39.
+
 - `2026-12-03` — [Scout 123 — Standard Amazon Ergo 1.0](./scout/scout-123-amazon-ergo-base-evaluation-routing.md#openrouter-campaign-result--december-3-2026) — `Retain incumbents`
   Storybook stopped on source-fidelity gaps. Dossier and CineForge need
   stricter schema support. US$0.41241991 accounted against US$14.00 on the

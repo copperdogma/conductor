@@ -1,5 +1,19 @@
 # Evaluated frontier model ledger
 
+## Z.ai GLM-5.4 — Scout 124, 2026-12-03
+
+Native selector `glm-5.4`, OpenRouter alias `z-ai/glm-5.4`, canonical checkpoint `z-ai/glm-5.4-20261202`. Fifteen terminal candidate generations bound to the exact dated Prime Intellect endpoint through generation receipts. The route accepted the requested low/high effort settings and reported usage, without independent level acknowledgment. One effort per task, no calibration or maximum-effort comparison. Stopped and untested settings remain unmeasured. Standard native Z.ai callability was outside the selection. [Campaign results, direct owner evidence and custody](../scout/scout-124-glm-54-evaluation-routing.md#results-and-replacement-decisions).
+
+| Owner | Evidence and reopening condition |
+|---|---|
+| Dossier | High namesake screen, GLM vs Sol 6.2 preserved 6/6 meanings for 36.36% lower subject cost and at least 37.55% lower inference time. Qualification lead only. Production has no separate namesake job. High long continuation lost required narrator attribution (4/5 vs Sol 6.1 at 5/5). Retain the shared Sol 6.1 production profile. The subsequent $0 replay verified both arms keep the women separate and store one open, source-linked legal-name question in Storybook. Reopen with an eligible production role and independent source coverage, or a justified change addressing long-history attribution. [Saved-graph and PostgreSQL follow-up](../scout/scout-124-glm-54-evaluation-routing.md#provider-free-namesake-consumer-replay--december-3-2026). |
+| Doc Web | High Barney .896974 vs Hydrogen .988481 and Flash .982418; all below .99. High assisted Image011 lost integral logo/date, seal and signature pixels after the real driver. Retain reviewed incumbent paths. Reopen on a source-backed improvement for literal text or protected edges. Low literal-table arm stopped at zero calls pending exact predispatch image/schema counting and billed-usage reconciliation. |
+| Board Game Ingester | High contours lost 11,276 material pixels vs Sol 1,258. Low orientation and Gemini both kept a sideways CC0 icon. Retain the reviewed incumbents. Reopen only for a change plausibly addressing exact physical boundaries or hard rotations. |
+| Storybook | High single extraction .923 linkage vs Opus .855 but invented surname and acquaintance; low persona 3/4 vs Luna 4/4; low photo read caption exactly but cold input exceeded $.001. Retain Dossier, Luna and Flash-Lite respectively. Reopen on a credible source-grounding/continuity improvement or route economics meeting the original-image ceiling. |
+| CineForge | High frames .516 combined vs Sol .761 and Luna .696; missed visible growth. Low ScriptBible .710 combined with a duplicated final act. Retain visual references and Gemini Flash-Lite for ScriptBible. Reopen on a change addressing source-grounded motion or screenplay partition. |
+
+Five owner campaigns used 53 paid generations and $2.389310065 usage-based spend. Conservative accounted total $2.390461083 of $68, with zero unresolved. No independent promotion panels triggered. No private production data or broadly representative reliability evidence.
+
 ## Amazon Ergo 1.0 — Scout 123, 2026-12-03
 
 Canonical Bedrock ID `amazon.ergo-1.0`, selected inference profile
