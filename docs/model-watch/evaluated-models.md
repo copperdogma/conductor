@@ -1,5 +1,26 @@
 # Evaluated frontier model ledger
 
+## MiniMax M4 — Scout 125, 2026-12-04
+
+Canonical `minimax/minimax-m4-20261203`, OpenRouter alias
+`minimax/minimax-m4`, creator selector `MiniMax-M4`. Three exact dated
+terminal candidate receipts pinned to Minimax. One setting per independent
+owner task. High or low was requested and billed reasoning was measured,
+without independent level acknowledgment. Provider-enforced strict schemas
+were unavailable on the routed diagnostic. Direct MiniMax access and broader
+reliability were outside this campaign.
+
+| Owner and task | Latest evidence and decision | Narrow retry trigger |
+|---|---|---|
+| Doc Web handwriting | High/32,768, 31,419 billed reasoning tokens. Barney .865928 vs Hydrogen .986695 and Flash .984505, below .99 for all. 314.085 s/$0.099671 for M4. Retain Hydrogen for reviewed handwriting and Flash for runtime. Later letters and recipe validation unmeasured. | New decision-bearing evidence plausibly improving literal transcription and generation time together on maintained source letters. |
+| CineForge ordered JPEGs | High/8,192, 1,784 billed reasoning tokens. Accepted JSON-object diagnostic; .53770 combined vs Sol .73215 and Luna .63925. M4 saw growth and missed teal, inferred unsupported motion, and took 27.655 s against ≤15 s. Retain Sol and Luna headless references. | New evidence of more grounded color and motion within the time budget, with a schema-enforcing route for production parity. |
+| Storybook photo/OCR | Low/8,192, 325 billed reasoning tokens. Both read the caption exactly and scored 7/9; M4 took 9.244 s and $0.00356410 billed. Cold input alone exceeded the $0.001 budget. Retain Flash-Lite. Later photo cases and upload flow unmeasured. | A verified original-image token envelope or eligible route that can fit both the $0.001 cold and 5 s gates. Effort alone cannot reduce the measured cold input charge. |
+
+Eleven calls accounted for US$0.297149151 including conservative fees
+(US$0.288189775 metered or usage-rated), zero unresolved, against US$12.85.
+No independent promotion panels triggered. [Campaign and direct owner
+evidence](../scout/scout-125-minimax-m4-evaluation-routing.md#results-and-replacement-decisions).
+
 ## Z.ai GLM-5.4 — Scout 124, 2026-12-03
 
 Native selector `glm-5.4`, OpenRouter alias `z-ai/glm-5.4`, canonical checkpoint `z-ai/glm-5.4-20261202`. Fifteen terminal candidate generations bound to the exact dated Prime Intellect endpoint through generation receipts. The route accepted the requested low/high effort settings and reported usage, without independent level acknowledgment. One effort per task, no calibration or maximum-effort comparison. Stopped and untested settings remain unmeasured. Standard native Z.ai callability was outside the selection. [Campaign results, direct owner evidence and custody](../scout/scout-124-glm-54-evaluation-routing.md#results-and-replacement-decisions).

@@ -1,5 +1,10 @@
 # Scout Log
 
+- `2026-12-04` — [Scout 125 — MiniMax M4 evaluation](./scout/scout-125-minimax-m4-evaluation-routing.md#results-and-replacement-decisions) — `Complete, retain incumbents`
+  M4 missed the Doc Web handwriting fidelity floor and CineForge's ordered-frame
+  quality and time gates. Storybook's photo score tied Flash-Lite, with higher
+  latency and cost. Eleven calls accounted for US$0.297149151 of US$12.85.
+
 - `2026-12-03` — [Scout 124 — GLM-5.4 evaluation](./scout/scout-124-glm-54-evaluation-routing.md#results-and-replacement-decisions) — `Complete, retain production incumbents`
   GLM won Dossier's two-snapshot namesake screen. A $0 Storybook replay
   confirmed that both arms kept the women separate and stored the aunt's
