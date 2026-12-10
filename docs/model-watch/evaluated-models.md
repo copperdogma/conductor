@@ -1,5 +1,17 @@
 # Evaluated frontier model ledger
 
+## Google Gemini Transcribe 1 — Scout 127, 2026-12-10
+
+`google/gemini-transcribe-1` (native `gemini-transcribe-1`), Interactions
+verbatim with speaker and word annotations, no effort control. [Owner report](https://github.com/copperdogma/storybook/blob/e3df22eed6b8facaff1cae6e3aa1a0bac214619e/docs/reports/story201-gemini-20261210.md)
+and [Scout 127](../scout/scout-127-gemini-transcribe-1.md). Access and
+contract passed, three Google calls successful. Fresh short-es cpWER 15.19%
+vs Scribe v2 9.39%, ordinary WER regression 4.14pp failed the 2pp limit.
+Slightly cheaper but slower on this clip. Retain Scribe. Pooled quality
+unmeasured. Reopen only for a changed checkpoint or substantive evidence
+of improved word fidelity under speaker labeling. Live 1 is distinct and
+untested.
+
 ## MiniMax M4 — Scout 125, 2026-12-04
 
 Canonical `minimax/minimax-m4-20261203`, OpenRouter alias

@@ -1,5 +1,7 @@
 # Scout Log
 
+- `2026-12-10` — [Scout 127 — Gemini Transcribe 1](./scout/scout-127-gemini-transcribe-1.md) — Storybook kept Scribe v2 after a per-clip word error regression. Live deferred.
+
 - `2026-12-04` — [Scout 125 — MiniMax M4 evaluation](./scout/scout-125-minimax-m4-evaluation-routing.md#results-and-replacement-decisions) — `Complete, retain incumbents`
   M4 missed the Doc Web handwriting fidelity floor and CineForge's ordered-frame
   quality and time gates. Storybook's photo score tied Flash-Lite, with higher

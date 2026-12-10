@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Gemini Transcribe 1
+
+- [Scout 127](docs/scout/scout-127-gemini-transcribe-1.md) records why Storybook retained Scribe v2 after the first matched recording exceeded the word error limit. Live transcription was deferred.
+
 ## 2026-12-03 — GLM-5.4 evaluation and namesake replay
 
 - Retain the current production models after 53 paid generations across five projects. GLM was cheaper and faster on two Dossier namesake snapshots, but missed required attribution in a longer history.
