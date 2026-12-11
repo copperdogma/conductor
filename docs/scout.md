@@ -1,5 +1,7 @@
 # Scout Log
 
+- `2026-12-11` — [Scout 128 — GPT-6.3 Astra thinking levels](./scout/scout-128-gpt63-astra-thinking-levels.md) — Five matched owner screens completed for US$7.25. Dossier medium led the namesake comparison against the historical Astra control. Keep current production models.
+
 - `2026-12-10` — [Scout 127 — Gemini Transcribe 1](./scout/scout-127-gemini-transcribe-1.md) — Storybook kept Scribe v2 after a per-clip word error regression. Live deferred.
 
 - `2026-12-04` — [Scout 125 — MiniMax M4 evaluation](./scout/scout-125-minimax-m4-evaluation-routing.md#results-and-replacement-decisions) — `Complete, retain incumbents`

@@ -1,5 +1,24 @@
 # Evaluated frontier model ledger
 
+## OpenAI GPT-6.3 Astra — Scout 128, 2026-12-11
+
+Native `gpt-6.3-astra`, canonical `openai/gpt-6.3-astra`, public alias
+GPT-6.3 Astra. Distinct from GPT-6.2 Astra and the separate Persistent
+execution mode. All five owners got exact native Standard Responses.
+Matched within-task screens used owner-approved public or synthetic inputs.
+67 generations settled at usage-rated US$7.246701275 of $110, $0 unknown.
+No xhigh trigger fired. Max, Persistent, and broad reliability remain
+unmeasured. [Campaign, exact owner evidence and worktrees](../scout/scout-128-gpt63-astra-thinking-levels.md#selected-execution--2026-12-11).
+
+| Owner task and tested effort | Verdict and narrow continuation |
+|---|---|
+| Dossier namesakes high/medium, 8,192 | 6/6 meanings each in two fresh snapshots. Medium was 41.81% cheaper and 43.53% faster than the fresh historical GPT-6 Astra reference. Keep medium as a comparison reference. Independent whole-role proof and a current economical control required to justify a switch. |
+| Dossier long continuation high/medium, 32,768 | 5/5 each against fresh Sol 6.1. Medium took 22.963 s vs 45.484 s and cost $0.676912 vs $0.179738. Retain Sol unless a material quality or operational gain justifies the long-history cost. |
+| Storybook complete extraction and linking high/medium, 65,536 | Both fail structure and linkage on the bounded panels. Retain Dossier-backed production and Opus reference. Reopen on verified structure/linking progress and sufficient economics for independent consumer proof. |
+| Doc Web tables medium/low and handwriting high/medium, 32,768 | Table fidelity and holds tie with Sol at 3.85× the cost. Handwriting .978693/.967207 on Barney, below .99. Keep Sol and reviewed Hydrogen/Flash roles. Reopen with a material efficiency or literal-fidelity change. Original-pixel crop unmeasured. |
+| Board Game Ingester orientation low/medium, 8,192 and contours high/medium, 65,536 | Both rotation arms missed mandatory hold. Contours improved over Sol but lost 64/32 material pixels, with 0/8 definite background leakage. Keep reviewed workflows. Reopen on source-backed required abstention or exact pixel preservation evidence. |
+| CineForge ordered frames high/medium, 16,384 | Medium .67065 beats high .56950 and trails both matched references on growth; both exceed $0.02. Retain Sol and Luna. Reopen on representative source-quality and cost evidence. Stillness, reserves and native video unmeasured. |
+
 ## Google Gemini Transcribe 1 — Scout 127, 2026-12-10
 
 `google/gemini-transcribe-1` (native `gemini-transcribe-1`), Interactions
