@@ -1,5 +1,77 @@
 # Evaluated frontier model ledger
 
+## DeepSeek V4.1 Flash 1214 — Scout 129, 2026-12-14
+
+Canonical `deepseek/deepseek-v4.1-flash-20261214`, requested
+`deepseek/deepseek-v4.1-flash-1214`, creator DeepSeek-V4.1-Flash-1214.
+First pass pinned Cloudflare with ZDR via OpenRouter. Native moving
+`deepseek-flash` untested. Separate from October 1017. [Scout 129
+and owner evidence](../scout/scout-129-deepseek-v41-flash-1214.md#owner-outcomes).
+
+**Final qualification, 2026-12-14.** [Keep Sol 6.1](../scout/scout-129-deepseek-v41-flash-1214.md#qualification-verdict).
+DeepSeek low omitted a required passage from two recipient claims in
+Storybook despite correct identities. Stopped at 12/23 pairs. Cold subject
+savings of 87.81% on that subset cannot compensate for missing evidence.
+Live timing and independent histories remain open. Require split-source
+fidelity and an eligible route before reopening. Retain all five incumbents.
+Paid training verified off. US$5.694190702 known plus $0.762470 held.
+
+[Offline parity audit](../scout/scout-129-deepseek-v41-flash-1214.md#incumbent-parity-audit)
+found full recipient evidence in 5/5 Sol 6.1 medium responses to one
+source, including two identical request configurations. The new Dossier
+qualification command applies the same obligation to both arms. No
+evidence of general reliability across independent sources.
+
+**Initial five-owner screen, 2026-12-14.** [Approved DeepSeek-only windows and direct
+owner evidence](../scout/scout-129-deepseek-v41-flash-1214.md#authorized-temporary-training-setting).
+All five owners reached the dated model. Account paid training restored
+off and verified after both windows. Known US$3.676037218 across all attempts
+plus $0.762470 prior unresolved. Retain incumbents.
+
+- Dossier high and low met 11/11 synthetic obligations each vs Sol 11/11.
+  Low long-history lead at $0.015823 vs $0.177438 with similar audit time.
+  Namesake low slower, high truncated once then recovered. No max trigger.
+  Require independent histories, eligible route and consumer validation.
+- Doc Web high failed Barney (.914901) and clipped Image011. Control parser
+  failed twice. Tables still need exact pre-count. Reopen for new fidelity evidence.
+- BGI low and high each held correctly then missed f24-04 like Gemini.
+  Earlier contour rejection stands. Reopen for proven hard-rotation gains.
+- Storybook photo none 8/9 and low 9/9 over 5 s, complete extraction high
+  failed linking or structure. Keep earlier persona decision. Reopen for
+  latency or source-grounded structure improvements respectively.
+- CineForge high frames .55515 and low ScriptBible .80995 below gates.
+  Two script false positives and correct partition warrant independent
+  scorer and screenplay evidence. No eligible follow-up effort trigger.
+
+**Initial DeepSeek upstream follow-up, 2026-12-14.** [Seven pinned requests in
+five owner repos](../scout/scout-129-deepseek-v41-flash-1214.md#deepseek-upstream-follow-through)
+received HTTP 404 before inference. OpenRouter excluded DeepSeek under
+paid-model training account policy. No new scores, spend or exposure.
+Retain incumbents and privacy settings. Reopen this route only on new
+owner eligibility evidence. Cloudflare decisions below remain intact.
+
+**Cloudflare.** 18 upstream shared-pool 429s in 22 candidate
+requests. Four answers, two with inconsistent reasoning counts. No
+within-task effort comparison or promotion. Reopen capacity stops only
+with evidence of restored owner access or a separately selected route.
+Require consistent completion accounting for affected reasoning tasks.
+
+- [Dossier](https://github.com/copperdogma/dossier/blob/32a3aabdcd5c613564612e44a6a16543fd2c1322/docs/evals/attempts/scout129-deepseek1214.md)
+  high namesakes blocked three times. Long high returned a compiled graph
+  with 373 implied visible tokens vs 2,414 tokenized. Diagnostic only.
+- [Doc Web](https://github.com/copperdogma/doc-web/blob/9ec6a677bb78f566d998bb8f6e3563da6ca9014e/docs/evals/attempts/104-deepseek1214-source-fidelity.md)
+  high handwriting and assisted crop capacity stops. Table low needs an
+  exact whole-request pre-count under 26K. No quality evidence.
+- [BGI](https://github.com/copperdogma/boardgame-ingester/blob/eb1f296f7c8230f4be62bcf2b6edef3c98abf92d/docs/evals/attempts/20261214-scout129-deepseek.md)
+  low orientation hold quarantined (170 reasoning > 163 completion).
+  Reject high contour on 6,446 lost and 1,255 leaked pixels. Revisit only
+  with improved edge fidelity and intact topology.
+- [Storybook](https://github.com/copperdogma/storybook/blob/b03dd11ebe9adcd12ffbe7edb93261b513641888/docs/evals/attempts/211-ds1214-scout129.md)
+  none warmth passed but exceeded 5 s, retain Luna pending interactive
+  latency evidence. None photo and high extraction capacity stops.
+- [CineForge](https://github.com/copperdogma/cine-forge/blob/d81c50a67146bfab08ae74cd3778af62a506a6dc/docs/evals/attempts/067-deepseek1214-cineforge.md)
+  high ordered frames and low ScriptBible capacity stops, unscored.
+
 ## OpenAI GPT-6.3 Astra — Scout 128, 2026-12-11
 
 Native `gpt-6.3-astra`, canonical `openai/gpt-6.3-astra`, public alias
