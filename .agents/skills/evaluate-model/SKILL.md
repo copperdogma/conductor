@@ -710,6 +710,19 @@ Do not copy private artifacts or duplicate the owning repo's full benchmark
 record. Leave worktrees and changes uncommitted unless the user separately asks
 for closeout or landing.
 
+When authorized to check in a completed evaluation, include cleanup in the
+same closeout. Inventory every temporary checkout, including delegated owner
+worktrees. Check in the intended changes and durable evidence in each owning
+repo first. Verify the exact commits against the agreed destination and confirm
+that evidence links still work outside the temporary checkout. Keep secrets and
+private artifacts out of Git. Inspect local edits, untracked and ignored files,
+locks, dependencies and active processes. Preserve and verify unique evidence
+before removing anything. Within cleanup authorization, retire idle, landed
+checkouts individually with non-forced Git worktree removal. Verify registration
+is gone and recovery refs remain. Report each path, branch, commit and outcome,
+including any retained worktree and why. If cleanup needs separate approval,
+give the exact remaining targets and sizes at check-in.
+
 End every completed evaluation handoff, including a single-owner follow-up, with
 the refreshed **final recommendation across all evaluated repos**: exact uses to
 adopt, retain or reject, and any still-open replacement decisions. If work remains,
