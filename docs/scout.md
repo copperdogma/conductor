@@ -1,5 +1,7 @@
 # Scout Log
 
+- `2026-12-18` — [Scout 131 — Gemini Helium](./scout/scout-131-gemini-helium.md) — Five owners completed for US$3.651607175. Retain incumbents despite faster extraction and graph construction.
+
 - `2026-12-14` — [Scout 129 — DeepSeek V4.1 Flash 1214](./scout/scout-129-deepseek-v41-flash-1214.md#qualification-verdict) — Retain incumbents across five projects. Dossier low missed required evidence in Storybook. Stopped at 12/23 pairs. Paid training verified off. US$5.69419 known plus $0.76247 held.
 
 - `2026-12-11` — [Scout 128 — GPT-6.3 Astra thinking levels](./scout/scout-128-gpt63-astra-thinking-levels.md) — Five matched owner screens completed for US$7.25. Dossier medium led the namesake comparison against the historical Astra control. Keep current production models.

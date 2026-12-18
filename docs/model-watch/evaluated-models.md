@@ -1,5 +1,20 @@
 # Evaluated frontier model ledger
 
+## Google Gemini Helium — Scout 131, 2026-12-18
+
+Native `gemini-helium` (Google, canonical `google/gemini-helium`), successor to Hydrogen.
+Authenticated GenerateContent across five owners, paid public/synthetic fixtures.
+[Campaign, configurations and accounting](../scout/scout-131-gemini-helium.md#owner-outcomes).
+Keep incumbents. Requested efforts below. Untested settings and independent promotion remain unmeasured.
+
+| Owner evidence | Outcome and reopening condition |
+|---|---|
+| [Doc Web](https://github.com/copperdogma/doc-web/blob/f1e731ada837b2f90e6174bbcd00bdf38eb6c1b5/docs/evals/attempts/108-helium-source-fidelity.md) | HIGH Barney .989201 below .99, XHIGH/32768 calibration no visible answer. HIGH crop lost signature endpoints and included captions. LOW tables exact pre-count failed. Require source fidelity and bounded completion, protected-edge improvement or demonstrated exact accounting respectively. |
+| [Storybook](https://github.com/copperdogma/storybook/blob/b44fcb0ba67279e7e8b387275fba260e71b22a5c/docs/evals/attempts/215-helium.md) | HIGH LC026 linkage .914 vs Opus .878, XHIGH calibration .730. HIGH LC001 structure .748. MINIMAL persona 2/3 vs Luna 3/3. FS001 cold input over budget, no generation. Need structural and uncertainty fidelity, Friday continuity or viable photo economics respectively. |
+| [Board Game Ingester](https://github.com/copperdogma/boardgame-ingester/blob/72a4c589c61a40665db65da8c0fc0991e0084ba9/docs/evals/attempts/20261218-scout131-helium.md) | Initial key invalid, access recovered and temporary key removed. LOW and MEDIUM calibration both kept f24-04 sideways. HIGH contour lost 7,891 pixels. Require new hard-rotation or exact edge evidence. |
+| [CineForge](https://github.com/copperdogma/cine-forge/blob/a11022d54866c64dcdb8092e7061faf863c3ba02/docs/evals/attempts/070-helium.md) | MEDIUM frames .59005, MINIMAL script .80995. Both over cost. Need grounded motion or supported themes within the respective ceilings. |
+| [Dossier](https://github.com/copperdogma/dossier/blob/cbb30bcd9a0a191a6cd3ede30a35d26952f0cacd/docs/evals/attempts/scout131-helium.md) | HIGH matched all 11 meanings faster, 92% and 23% costlier. Consider lower effort calibration only under a credible savings hypothesis or changed speed objective. |
+
 ## DeepSeek V4.1 Flash 1214 — Scout 129, 2026-12-14
 
 Canonical `deepseek/deepseek-v4.1-flash-20261214`, requested
