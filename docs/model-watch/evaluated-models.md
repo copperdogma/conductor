@@ -1,5 +1,22 @@
 # Evaluated frontier model ledger
 
+## Google Gemini Live 1 — Scout 133, 2026-12-20
+
+`google/gemini-live-1` · Developer API `models/gemini-live-1`, version
+`gemini-live-1`. [Storybook Attempt 220](/Users/cam/.codex/worktrees/live12/storybook/docs/evals/attempts/220-gemini-live1.md) · [Scout 133](../scout/scout-133-gemini-live-1.md).
+Native Bidi setup and audio passed with Kore and minimal by default.
+First speech 1.16s vs 3.69s, timely stops 6/6 vs 1/4 active incumbent starts.
+One incomplete Gemini spoken correction at 512, one separate success at 2048.
+[Attempt 221](/Users/cam/.codex/worktrees/live12/storybook/docs/evals/attempts/221-gemini-qualify.md)
+at 2048 completed both fresh corrections (300/320 ms to yield) and began a
+relevant answer while a note was pending. Gemini overlapped resumed speech
+and dropped the list after “uh-huh”. The incumbent also dropped it.
+**Cam selected Gemini Live 1 for Conversation mode.**
+[Storybook owns the implementation](/Users/cam/.codex/worktrees/live12/storybook/docs/stories/story-211-gemini-live1.md#adoption-handoff) in a separate story.
+Nova-3, Luna and ElevenLabs remain active until rollout. Compare both paths
+on recovery, real devices and longer conversations before switching.
+Private-data eligibility remains open. Higher thinking was outside this screen.
+
 ## OpenAI GPT-Live-1.2 — Scout 132, 2026-12-20
 
 `openai/gpt-live-1.2` (native `gpt-live-1.2`, no other snapshot established).

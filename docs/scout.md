@@ -1,5 +1,7 @@
 # Scout Log
 
+- `2026-12-20` — [Scout 133 — Gemini Live 1](./scout/scout-133-gemini-live-1.md) — Selected for Storybook Conversation mode. Storybook owns a separate implementation story. Current providers remain active.
+
 - `2026-12-20` — [Scout 132 — GPT-Live-1.2](./scout/scout-132-gpt-live-12.md) — Close miss. Live responded sooner in the initial screen, but Storybook had less speech overlap in all six follow-up pairs. Retain current providers and wait for better native turn-taking.
 
 - `2026-12-18` — [Scout 131 — Gemini Helium](./scout/scout-131-gemini-helium.md) — Five owners completed for US$3.651607175. Retain incumbents despite faster extraction and graph construction.
