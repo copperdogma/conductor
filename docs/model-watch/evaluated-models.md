@@ -1,5 +1,30 @@
 # Evaluated frontier model ledger
 
+## OpenAI GPT-Live-1.2 — Scout 132, 2026-12-20
+
+`openai/gpt-live-1.2` (native `gpt-live-1.2`, no other snapshot established).
+[Storybook Attempt 216](https://github.com/copperdogma/storybook/blob/87ca7a55356064c9ce0b359dce1bf25bde85845e/docs/evals/attempts/216-live12.md) · [Scout 132](../scout/scout-132-gpt-live-12.md).
+Direct Live WebSocket callable, exact ID, client delegation, low speech eagerness.
+Eight paired synthetic voice cases, 62% lower median first speech proxy at
+higher sample cost. Confirmed session closure before socket 1006. Repaired
+empty-result harness once. Medium trigger absent, high untested, no Live
+reasoning control. Retain current stack. Reopen only with independent
+browser playback, capture, interruption and delegated retrieval qualification.
+Camera, private use, long sessions and human voice preference unmeasured.
+
+[Browser follow-up, Attempt 217](https://github.com/copperdogma/storybook/blob/87ca7a55356064c9ce0b359dce1bf25bde85845e/docs/evals/attempts/217-live12-browser.md)
+stopped at shared offline reload recovery before any paid or authenticated
+request. No change to the screen result. Require recovery of an interrupted
+turn's audio and transcript in the owner UI before browser requalification.
+
+[Attempt 218](https://github.com/copperdogma/storybook/blob/87ca7a55356064c9ce0b359dce1bf25bde85845e/docs/evals/attempts/218-live12-qualification.md)
+passed local owner reload recovery. Chrome WebRTC connected with the requested
+settings and confirmed 27s, estimated $0.0225. Decoded output continued 600ms
+after “Wait” versus the 500ms limit. Stop and retain the incumbent. A later
+repeated delegation canceled the only fixture result, so exclude lookup
+quality. No paired browser result. Reopen after improved interruption control
+or provider changes and a corrected same-fact lookup test.
+
 ## Google Gemini Helium — Scout 131, 2026-12-18
 
 Native `gemini-helium` (Google, canonical `google/gemini-helium`), successor to Hydrogen.
