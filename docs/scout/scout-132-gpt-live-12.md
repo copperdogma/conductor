@@ -5,9 +5,12 @@
 · [Pricing](https://developers.openai.com/api/docs/pricing#live-session-duration)
 · [Data controls](https://developers.openai.com/api/docs/guides/your-data)
 
-**Decision** — Keep Storybook’s current voice providers. The independent
-[WebRTC check](#recovery-and-webrtc-decision--2026-12-20) exceeded the
-interruption limit. The recovery fix and evidence are in
+**Decision** — Reject GPT-Live-1.2 as a close miss. Keep Storybook’s
+current voice providers. Live responded sooner in the component screen,
+but [six matched interruption pairs](https://github.com/copperdogma/storybook/blob/51f8207d97ac8c7dae953bff24a01da1f916d996/docs/evals/attempts/219-live12-interrupt.md) all favored Storybook on
+total speech overlap. Cam chose to wait for better native turn-taking.
+No additional infrastructure or scheduled rerun is planned. The recovery
+fix and initial evidence are in
 [Storybook 87ca7a55](https://github.com/copperdogma/storybook/commit/87ca7a55356064c9ce0b359dce1bf25bde85845e).
 
 ## Original proposal
@@ -192,3 +195,19 @@ screen. The stop preceded the incumbent, ten-pair panel and listening comparison
 No inference about incumbent interruption, private suitability or comparative
 browser speed. Require improved playout control or provider behavior and offline
 repeated-lookup handling before further paid qualification.
+
+## Matched interruption follow-up — 2026-12-20
+
+[Storybook Attempt 219](https://github.com/copperdogma/storybook/blob/51f8207d97ac8c7dae953bff24a01da1f916d996/docs/evals/attempts/219-live12-interrupt.md)
+used three scripts twice in reversed order. Keep the incumbent. It had less
+total simultaneous speech in all six pairs, median 420ms vs 1030ms. Both
+miss the absolute 500ms gate. First stop passed 2/4 incumbent and 1/6 Live
+active starts. Two incumbent pauses led to resumed speech. Live's only
+pass also resumed. A causal local mute brought all ten active stops within
+160ms and preserved the next replies, but cut off speech during acknowledgments,
+other voices and tones. Reject hard muting. A custom workaround could outlive the model
+limitation it addresses. Revisit only after a material provider or model
+improvement in native interruption handling. The original
+same-fact fixture issue passed offline regressions. No retrieval rerun, human
+preference, private audio, adoption or rollout. New spend estimate $0.240136,
+browser cumulative $0.262636 of $3. No unresolved usage.
