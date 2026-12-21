@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21 — Evaluation safeguards
+
+- [Scout 134](docs/scout/scout-134-model-specializer.md) records the Doc Web
+  results. Evaluation skills and the attempt template now check source
+  overlap and preserve candidate losses when the current model is retained.
+
 ## 2026-12-10 — Gemini Transcribe 1
 
 - [Scout 127](docs/scout/scout-127-gemini-transcribe-1.md) records why Storybook retained Scribe v2 after the first matched recording exceeded the word error limit. Live transcription was deferred.

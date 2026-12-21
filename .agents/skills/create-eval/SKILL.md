@@ -44,5 +44,19 @@ populate them with a product eval workspace.
 7. Check that every referenced path exists and hand off the next execution to
    `/improve-eval`.
 
+## When examples influence selection
+
+Define what must be unseen for the intended claim. Assign each source a
+stable group ID before splitting. Keep derivatives together across training,
+prompt development, validation and final testing. For example, rotating a
+component tests robustness on that component. An unseen-component claim
+requires a different original. Plan a group intersection and duplicate check
+and record the split manifest. If lineage is unknown, narrow the claim.
+
+Choose candidates on development or validation data. Reserve independent
+confirmation until the choice and gates are fixed. Plan to keep each raw
+score and signed candidate-minus-baseline difference, including losses,
+separate from the outcome after any fallback.
+
 Do not create an orphan child eval, duplicate an existing runner surface, or
 mark a scaffold as measured evidence.

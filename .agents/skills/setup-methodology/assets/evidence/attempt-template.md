@@ -9,7 +9,8 @@
 - Primary metric and aggregation:
 - Quality and operational gates:
 - Proposed change:
-- Development inputs and independent validation inputs:
+- Development and selection inputs, reserved confirmation set, and unit that must be unseen:
+- Source group IDs, split manifest and duplicate check when examples influence selection:
 - Maximum calls, elapsed time, and spend:
 - Stop condition and one possible confirmation batch:
 - Authorization evidence / scope:
@@ -19,10 +20,11 @@
 - Run command and environment:
 - Subject/provider identity, if applicable:
 - Revision and artifact references:
-- Metric result and comparison to baseline:
+- Raw candidate and baseline scores, direction, signed difference (candidate minus baseline), units and scorer evidence:
+- Outcome after any fallback, recorded separately from the raw difference:
 - Cost and latency, if measured:
 - Significant findings and mismatch classifications:
-- Validation overlap or contamination:
+- Group counts, overlap, exposure and unknown lineage affecting independence:
 - Outcome: adopt / reject / uncertain / blocked / no action
 - Remaining limitations and next trigger:
 

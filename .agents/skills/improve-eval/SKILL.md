@@ -37,8 +37,12 @@ scope and budget. Do not infer a spend allowance from an eval request alone.
 Run only within the authorized bound. Start with the cheapest analysis that
 can change the decision; stop if it rules out the proposed experiment.
 
-Keep development inputs distinct from independent validation inputs. Disclose
-overlap or exposure; do not call tuned-on inputs independent confirmation.
+Before claiming independent confirmation, intersect source group IDs and
+check for duplicate content across the proposed holdout and all inputs
+used for training, prompt changes or selection. Record group counts,
+overlap and unknown lineage. Distinct filenames or pixel hashes alone
+cannot rule out related variants. Treat exposed examples as development
+evidence and narrow claims when independence cannot be established.
 Predeclare when one confirmation batch is useful and include it in the
 authorized budget. Do not repeat a favorable run to seek a better result. If
 the evidence remains borderline after that batch, report it as uncertain.
@@ -46,6 +50,12 @@ the evidence remains borderline after that batch, report it as uncertain.
 When authorized, make the smallest change tied to the measured cause, rerun
 the relevant eval, and record results, code/data identity, metric, cost,
 latency when relevant, and limitations in the attempt record and registry.
+Preserve paired scores and signed candidate-minus-baseline differences
+with units, metric direction and scorer references. Report fallback or
+retention separately. If accuracy falls from 90% to 87%, record −3 percentage
+points even when retaining the incumbent leaves production unchanged.
+Keep failed or unscored calls visible and omit unsupported deltas.
+
 Separate diagnostic or non-replayable results from decision-grade evidence.
 Do not adopt or change runtime defaults from a score that fails the project's
 quality, identity, safety, or operational gates.
