@@ -1,5 +1,21 @@
 # Evaluated frontier model ledger
 
+## Anthropic Opus 5.6 and Sonnet 5.6 — Scout 135, 2026-12-22 UTC
+
+`anthropic/claude-opus-5-6` (Claude Opus 5.6) and
+`anthropic/claude-sonnet-5-6` (Claude Sonnet 5.6). Direct Messages, exact
+native IDs callable for both, no other snapshot or router equivalence.
+[Campaign and receipts](../scout/scout-135-claude56.md#reconciliation).
+Unlisted settings unmeasured. No deployment or private eligibility.
+
+| Owner | Task decision and narrow trigger |
+|---|---|
+| [BGI](https://github.com/copperdogma/boardgame-ingester/blob/f7c02624cde4971c5ce034d9dff41de286d7a768/docs/evals/attempts/20261222-scout135-claude56.md) | Low both miss, medium calibration Sonnet misses, Opus 26/26 vs 22/26. Recommend reviewed isolated Opus medium only. Require new independent scope before expansion. High contours both damage rims, need lossless edge evidence. |
+| [Doc Web](https://github.com/copperdogma/doc-web/blob/d828cedecd5b9f2b24804a58f26bd19405f353f2/docs/evals/attempts/110-claude56.md) | High and xhigh handwriting both below .99. Require literal accuracy improvement. Low table and high crop native constraints rejected. Need supported bounds or authorized local enforcement and improved protected geometry. |
+| [Storybook](https://github.com/copperdogma/storybook/blob/be832262adc680f9fbd87c1f36af3048fd4831b8/docs/evals/attempts/224-claude56.md) | High extraction fails source fidelity or structure. Sonnet xhigh restores uncertainty but loses linkage. Need both together. Low persona requires lower costs and safe advice behavior. Photo count only, need cold input below $.001. |
+| [Dossier](https://github.com/copperdogma/dossier/blob/90121cab024793af96b6b09aaded405909edadee/docs/evals/attempts/scout135-claude56.md) | High namesakes and history 11/11 meanings tied Sol at higher cost. Revisit for credible savings or a latency priority worth the premium. |
+| [CineForge](https://github.com/copperdogma/cine-forge/blob/35428f2f62fbde7a399cdfe46032fef92940733d/docs/evals/attempts/071-claude56.md) | Medium frames below .80, no low trigger. Need visual fidelity improvement. Low script strict integer bounds rejected, diagnostics over $.01. Need native contract and viable cost. |
+
 ## Google Gemini Live 1 — Scout 133, 2026-12-20
 
 `google/gemini-live-1` · Developer API `models/gemini-live-1`, version

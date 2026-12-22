@@ -1,5 +1,7 @@
 # Scout Log
 
+- `2026-12-22` — [Scout 135 — Claude Opus and Sonnet 5.6](./scout/scout-135-claude56.md) — Opus medium corrected four additional isolated asset orientations. Keep other incumbents. $4.49 across five owners.
+
 - `2026-12-21` — [Scout 134 — Google Model Specializer](./scout/scout-134-model-specializer.md) — Retain reviewed Sol. Both untuned Flash-Lite prompts passed 0/20 pages versus 13/20. Added source overlap and signed comparison checks.
 
 - `2026-12-20` — [Scout 133 — Gemini Live 1](./scout/scout-133-gemini-live-1.md) — Selected for Storybook Conversation mode. Storybook owns a separate implementation story. Current providers remain active.

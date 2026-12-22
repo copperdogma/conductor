@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 — Claude Opus and Sonnet 5.6
+
+- [Scout 135](docs/scout/scout-135-claude56.md) records five owner comparisons and the Opus medium replacement for reviewed public or synthetic asset orientation.
+
 ## 2026-12-21 — Evaluation safeguards
 
 - [Scout 134](docs/scout/scout-134-model-specializer.md) records the Doc Web
