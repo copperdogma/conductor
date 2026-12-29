@@ -1,5 +1,7 @@
 # Scout Log
 
+- `2026-12-29` — [Scout 139 — Fil for CineForge](./scout/scout-139-fil.md) — CineForge Story 240 adds editable reuse of Design Study inputs. Upfront pricing remains a separate recommendation.
+
 - `2026-12-22` — [Scout 135 — Claude Opus and Sonnet 5.6](./scout/scout-135-claude56.md) — Opus medium corrected four additional isolated asset orientations. Keep other incumbents. $4.49 across five owners.
 
 - `2026-12-21` — [Scout 134 — Google Model Specializer](./scout/scout-134-model-specializer.md) — Retain reviewed Sol. Both untuned Flash-Lite prompts passed 0/20 pages versus 13/20. Added source overlap and signed comparison checks.
